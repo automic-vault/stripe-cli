@@ -5,6 +5,7 @@ replaces:
   brew:stripe-cli
 
 build: |
+  export MACOSX_DEPLOYMENT_TARGET=14.4
   make build
   codesign --force --options runtime --timestamp \
     --identifier stripe \
